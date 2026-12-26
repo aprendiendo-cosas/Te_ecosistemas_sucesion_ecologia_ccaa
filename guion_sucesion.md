@@ -22,7 +22,6 @@ De manera más específica, los objetivos de esta sesión son:
  + Establecer relaciones entre la sucesión y las dinámicas poblacionales de las especies, así como con los procesos ya estudiados de interacciones intra e interespecíficas. 
  + Reconocer a la sucesión ecológica como un proceso que integra en gradiente temporal las dinámicas de las poblaciones y de las comunidades ecológicas.
  + Reconocer las relaciones entre sucesión ecológica y otras propiedades emergentes de los ecosistemas (producción primaria, secundaria, etc.)
- + Conocer la relación entre la sucesión ecológica y las herramientas de restauración de ecosistemas.
 
 
 
