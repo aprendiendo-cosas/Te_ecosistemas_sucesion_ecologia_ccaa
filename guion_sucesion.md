@@ -6,7 +6,7 @@
 > + **_Autor_**: Curro Bonet-García (fjbonet@uco.es)
 > + **Duración**: Aproximadamente 1 hora.
 
-![portada](https://raw.githubusercontent.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/refs/tags/2023_2024/imagenes/portada.jpg)
+![portada](https://raw.githubusercontent.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/refs/tags/2026_2027/imagenes/portada.jpg)
 
 [TOC]
 
@@ -28,13 +28,17 @@ De manera más específica, los objetivos de esta sesión son:
 
 ## 2 Material gráfico para seguir el hilo
 
+La siguiente figura muestra una foto fija del esquema que usamos en la pizarra para acompañar la explicación. 
+
+![grafica_estatica](https://raw.githubusercontent.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/refs/tags/2026_2027/imagenes/secuencia_tiempo.png)
 
 
-![grafica_estatica](https://raw.githubusercontent.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/refs/heads/main/imagenes/secuencia_tiempo.png)
 
-[Grafica_interactiva](https://aprendiendo-cosas.github.io/Te_ecosistemas_sucesion_ecologia_ccaa/presentacion/secuencia_tiempo.html)
+Y en este marco puedes ver la animación dinámica. 
 
+<iframe src="https://rawcdn.githack.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/2026_2027/presentacion/secuencia_tiempo.html" title="Gráfica interactiva de la sucesión ecológica" style="width:100%; aspect-ratio:1600/905; border:1px solid #ddd;" allowfullscreen></iframe>
 
+<a href="https://rawcdn.githack.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/2026_2027/presentacion/secuencia_tiempo.html" target="_blank">Abrir la gráfica a pantalla completa</a>
 
 
 
@@ -246,7 +250,7 @@ Esta hipótesis es muy conocida, pero conviene tomarla con cautela. Su apoyo emp
 
 ****
 
-[Aquí](https://github.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/archive/refs/tags/2024_2025.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
+[Aquí](https://github.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/archive/refs/tags/2026_2027.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
 
 ****
 Haz click [aquí](https://github.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/releases) para ver cómo ha cambiado este guión en los distintos cursos académicos.
