@@ -24,13 +24,27 @@ De manera más específica, los objetivos de esta sesión son:
  + Reconocer las relaciones entre sucesión ecológica y otras propiedades emergentes de los ecosistemas (producción primaria, secundaria, etc.)
  + Conocer la relación entre la sucesión ecológica y las herramientas de restauración de ecosistemas.
 
-## 2 Qué es la sucesión ecológica
+
+
+## 2 Material gráfico para seguir el hilo
+
+
+
+![grafica_estatica](https://raw.githubusercontent.com/aprendiendo-cosas/Te_ecosistemas_sucesion_ecologia_ccaa/refs/heads/main/imagenes/secuencia_tiempo.png)
+
+[Grafica_interactiva](https://aprendiendo-cosas.github.io/Te_ecosistemas_sucesion_ecologia_ccaa/presentacion/secuencia_tiempo.html)
+
+
+
+
+
+## 3 Qué es la sucesión ecológica
 
 Imaginemos la lava de un volcán que acaba de enfriarse. No hay suelo, ni plantas, ni animales: solo roca. Si volviéramos a ese lugar al cabo de unas décadas, quizá encontraríamos líquenes, musgos y algunas hierbas que asoman entre las grietas. Unos siglos después es posible que camináramos por un bosque. Nadie lo ha plantado y nadie ha dirigido la obra. ¿Cómo se ha pasado de la roca al bosque?
 
 La sucesión ecológica es la respuesta a esa pregunta. Para comprenderla necesitamos casi todo lo que sabemos sobre el funcionamiento de la naturaleza: cómo crecen las poblaciones, cómo se dispersan los organismos, cómo compiten o se ayudan las especies y cómo circulan la materia y la energía. Solemos estudiar estos procesos por separado. La sucesión los reúne en una misma historia, en la que cada uno entra en escena a su debido tiempo.
 
-### 2.1 Definición
+### 3.1 Definición
 
 La **sucesión ecológica** es un patrón de cambio continuo en el tiempo de las comunidades ecológicas que ocupan un sitio concreto. Se trata, por tanto, de un proceso por el cual las especies y las comunidades de un mismo lugar van cambiando.
 
@@ -42,7 +56,7 @@ A escala de paisaje, el punto de partida es una roca desnuda que va siendo colon
 
 El reemplazo de especies es casi siempre inevitable, en el sentido de que suele conducir a un «destino» final parecido. De alguna forma, ese destino funciona como un atractor: la sucesión lleva a los sistemas ecológicos hacia un estado determinado. Sin embargo, ese estado no está escrito de antemano. El orden en el que llegan las especies, la historia del sitio y el azar pueden conducir a comunidades distintas, incluso con las mismas condiciones ambientales. Por eso usamos las comillas. Más adelante se abordan otros matices de esta idea.
 
-### 2.2 Una propiedad emergente
+### 3.2 Una propiedad emergente
 
 Lo más llamativo de la sucesión ecológica es que ninguno de los organismos que participan en ella lleva en su genoma un mensaje que la dirija. No hay un patrón genético asociado a este proceso. La sucesión ocurre de manera espontánea y no reside en los elementos que constituyen el ecosistema. Es, por tanto, una **propiedad emergente** de las comunidades y de los ecosistemas.
 
@@ -50,23 +64,23 @@ La comparación con la cicatrización de una herida ayuda a entender esta idea. 
 
 Sin embargo, hay una diferencia importante entre los dos procesos. La cicatrización está codificada en el genoma, y hay células especializadas que se encargan de ella. También puede considerarse una propiedad emergente, porque ninguna célula la dirige por sí sola. Pero todas esas células comparten un mismo programa genético, moldeado por la selección natural. En la sucesión no existe un programa común: el proceso surge de la colonización progresiva de distintas especies, que llegan de una manera no coordinada. Aun así, el resultado es un patrón que parece responder a un propósito, el de llegar a ese destino final.
 
-## 3 Conceptos clave para entender el proceso
+## 4 Conceptos clave para entender el proceso
 
 Antes de analizar cómo funciona la sucesión conviene definir algunos conceptos que permiten describirla: la serie, el clímax, las perturbaciones y los tipos de sucesión.
 
-### 3.1 Serie
+### 4.1 Serie
 
 Se denomina **serie** al conjunto de comunidades ecológicas que se van reemplazando unas a otras a lo largo de la sucesión.
 
 En cada tipo de clima y en cada tipo de suelo pueden vivir organismos y comunidades diferentes. Por eso no hay una única serie, sino muchas. Es lo que los botánicos llaman series de vegetación. La composición específica de una serie no es la misma en un suelo ácido que en otro que no lo es, ni en un lugar lluvioso que en uno seco. También influyen las razones biogeográficas. Por ejemplo, en los encinares de Sierra Morena no encontramos cactus.
 
-### 3.2 Clímax
+### 4.2 Clímax
 
 El estado final de la sucesión se denomina **clímax**. Es el punto más avanzado al que puede llegar un ecosistema en un territorio determinado. Al alcanzarlo, la sucesión se detiene.
 
 ¿Por qué se detiene ahí? La razón es que el ecosistema ha llegado a su máximo desarrollo. En ese estado aprovecha al máximo la energía del Sol y el resto de los recursos disponibles para mantener la mayor biomasa posible. Esto no implica que todos los flujos sean máximos. La producción primaria neta, por ejemplo, suele ser mayor en las fases intermedias. En el clímax, casi todo lo que se produce se gasta en la respiración del propio ecosistema, y por eso la biomasa deja de aumentar. Esta idea conecta con la ley del mínimo: el clímax se alcanza cuando hay algún factor limitante que no se puede superar de ninguna manera. Dicho de otra forma, el sistema ha llegado a la capacidad máxima que permite el medio físico.
 
-### 3.3 El clímax depende de las condiciones ambientales
+### 4.3 El clímax depende de las condiciones ambientales
 
 Si el clímax es el máximo que permite el medio, será distinto en cada lugar. Comparemos dos puntos del planeta. En el ecuador, la sucesión conduce a un bosque tropical. En una zona cercana a los polos, las condiciones son mucho más inhóspitas y el equilibrio entre el ecosistema y el ambiente se alcanza mucho antes. Allí, el máximo desarrollo posible puede ser un paisaje de roca desnuda con algunas hierbas o algunos líquenes.
 
@@ -74,7 +88,7 @@ Esto no implica que los ecosistemas de las zonas inhóspitas estén perturbados,
 
 El mismo patrón que se observa a escala planetaria se reproduce a escala de una montaña. En las cumbres, las condiciones se parecen a las de los polos, mientras que en las zonas medias y bajas se asemejan más a las de una región templada o a las del ecuador. Por tanto, en la parte alta la sucesión es mucho más lenta y se detiene antes. Sierra Nevada es un buen ejemplo. Las comunidades de sus zonas altas parecen propias del inicio de la sucesión si se observan con la mirada de un clima más benigno. Sin embargo, han llegado al máximo que permiten sus condiciones ambientales.
 
-### 3.4 Perturbaciones: el clímax como equilibrio teórico
+### 4.4 Perturbaciones: el clímax como equilibrio teórico
 
 El clímax es un concepto controvertido. Los humanos tendemos a obsesionarnos con los destinos finales. Si aceptamos que la sucesión conduce al clímax, es fácil concluir que todo lo que no sea un bosque está mal, está incompleto o no funciona. Esa conclusión es errónea.
 
@@ -90,7 +104,7 @@ El clímax es, en definitiva, un equilibrio teórico que en la realidad se rompe
 >
 > **Respuesta.** Sí. A largo plazo cambian el clima, el suelo y la geología, y con ellos cambia el clímax. Los fósiles son una muestra de esos cambios. Esta idea conecta la ecología con la evolución.
 
-### 3.5 Sucesión primaria y secundaria
+### 4.5 Sucesión primaria y secundaria
 
 El punto en el que se inicia el proceso permite distinguir dos tipos de sucesión:
 
@@ -99,11 +113,11 @@ El punto en el que se inicia el proceso permite distinguir dos tipos de sucesió
 
 En el ámbito de las ciencias ambientales interesa sobre todo la sucesión secundaria, porque está conectada con la restauración ecológica.
 
-## 4 Cómo funciona la sucesión: recorrido por una sucesión primaria
+## 5 Cómo funciona la sucesión: recorrido por una sucesión primaria
 
 Hasta aquí hemos descrito la sucesión en términos generales. Veamos ahora qué ocurre a una escala más cercana. Para ello recorreremos una sucesión primaria, que permite observar el proceso desde su inicio.
 
-### 4.1 Qué se representa
+### 5.1 Qué se representa
 
 Utilizaremos una gráfica como guía. En el eje X se representa el tiempo. En el eje Y se representan tres propiedades del sistema:
 
@@ -113,7 +127,7 @@ Utilizaremos una gráfica como guía. En el eje X se representa el tiempo. En el
 
 El patrón de cambio de estas tres variables es muy parecido, por lo que se representa con una sola línea. Dicha línea no es recta, sino que tiene pequeñas oscilaciones. Cada una de ellas puede corresponder a un año y representa los cambios estacionales. Aunque la estacionalidad no forma parte de la definición de sucesión, existe y se superpone a ella.
 
-### 4.2 Los primeros organismos
+### 5.2 Los primeros organismos
 
 El punto de partida es un suelo desnudo. Puede proceder de una erupción volcánica, de la retirada de un glaciar o de un incendio devastador que haya destruido la vegetación y erosionado todo el suelo. ¿Qué tipo de organismos llegan primero a un lugar así? Es evidente que no puede establecerse un elefante ni un león.
 
@@ -124,13 +138,13 @@ Para responder a esta pregunta es útil recordar la diferencia entre dos tipos d
 
 Los primeros en llegar son buenos colonizadores, y muchos de ellos son estrategas de la r. Es el caso de las hierbas anuales, que aparecen en cuanto hay un poco de sustrato. Sin embargo, no todos los pioneros siguen esa estrategia. Sobre la roca desnuda se establecen algunos líquenes y pequeños musgos que crecen despacio y viven mucho tiempo. Su éxito se debe a que se dispersan bien y toleran condiciones muy duras. Estos primeros organismos son, además, autótrofos: producen su propio alimento a partir de la energía del Sol y de los pocos recursos disponibles.
 
-### 4.3 Dominio de los cambios alogénicos
+### 5.3 Dominio de los cambios alogénicos
 
 En los estadios iniciales, casi todo lo que ocurre en el territorio se debe a las condiciones abióticas. La temperatura es la que impone el clima y la humedad es la que aportan las precipitaciones. Si hay una grieta en el suelo es porque el agua se ha congelado y la ha provocado. Estos cambios, causados por factores ajenos a la vida, se denominan **cambios alogénicos**.
 
 Los primeros organismos aprovechan esas pequeñas modificaciones del medio. Un hueco minúsculo en la roca puede ser suficiente para que se establezcan. Los líquenes, por ejemplo, son capaces de adherirse a la roca y obtienen parte de sus nutrientes de las partículas en suspensión. A veces exudan sustancias que fracturan la roca a escala microscópica. Estos últimos son ya cambios de origen biológico, pero en esta fase la mayor parte sigue siendo alogénica. No hay, por ejemplo, un microclima húmedo como el que se percibe al entrar en un bosque.
 
-### 4.4 Facilitación
+### 5.4 Facilitación
 
 Poco a poco la biomasa empieza a aumentar. La primera especie que llega no tiene competidores y aprovecha todos los recursos disponibles, aunque sean muy escasos. Por eso tiende a crecer de manera exponencial. La diversidad es todavía muy baja. Con una o dos especies no se puede hablar de comunidad, y apenas hay interacciones interespecíficas: no hay competencia entre especies ni depredación.
 
@@ -142,7 +156,7 @@ Las especies pioneras facilitan la llegada de otras porque tienen cierta capacid
 
 La facilitación no es un proceso deliberado. Es una simple consecuencia de la actividad de los organismos. De hecho, tiene un resultado paradójico para las especies pioneras, que con el tiempo serán reemplazadas por aquellas a las que facilitaron la llegada. **Podría decirse que la facilitación es una especie de suicidio de las especies pioneras.** Por supuesto, no hay en ello ninguna intención.
 
-### 4.5 De dónde llegan las especies
+### 5.5 De dónde llegan las especies
 
 Las especies que se incorporan no surgen de la nada. Llegan desde otros lugares cuya situación sucesional es más avanzada, como un bosque cercano que no ha sufrido una perturbación. La sucesión depende, por tanto, de la dispersión.
 
@@ -150,13 +164,13 @@ Esta idea conecta con los conceptos de metapoblación y de biogeografía de isla
 
 Llegar a un sitio, sin embargo, no es suficiente. Es posible que un lince o un águila alcancen el territorio en estas primeras fases, pero no podrán establecerse porque todavía no se dan las condiciones adecuadas para ello.
 
-### 4.6 Se construye la red trófica
+### 5.6 Se construye la red trófica
 
 Gracias a la facilitación, el número de especies aumenta. Empieza a haber suelo y aparecen las primeras interacciones interespecíficas. Llegan los herbívoros, al principio animales pequeños que se alimentan de los productores primarios ya establecidos. Se forma así una red trófica incipiente.
 
 Los organismos que mueren proporcionan alimento a los descomponedores, y entonces cobra sentido el proceso de descomposición. Los hongos, por ejemplo, se alimentan de la materia orgánica muerta y liberan sustancias ácidas que favorecen la edafogénesis, es decir, la formación de suelo. Todo este proceso puede durar cientos de años.
 
-### 4.7 Tolerancia
+### 5.7 Tolerancia
 
 En un momento determinado empieza a operar otro tipo de proceso. La **tolerancia** ocurre cuando las especies que llegan no son ni facilitadas ni inhibidas por las que ya estaban. Hay, por tanto, cierta neutralidad inicial: las especies nuevas son capaces de convivir con las existentes.
 
@@ -168,7 +182,7 @@ Sin embargo, la tolerancia es algo más que neutralidad. El modelo de Connell y 
 >
 > **Respuesta.** Sí, y lo hace casi desde el principio. En cuanto una especie crece, se topa con su propio límite.
 
-### 4.8 La vida toma el control: cambios autogénicos y homeostasis
+### 5.8 La vida toma el control: cambios autogénicos y homeostasis
 
 Conforme avanza la sucesión, la vida va tomando el control del sistema. Los cambios, que al principio eran casi exclusivamente alogénicos, pasan a ser sobre todo **cambios autogénicos**, es decir, provocados por la actividad de los propios organismos. El efecto de las condiciones ambientales no desaparece. Lo que ocurre es que el aumento de la biomasa, de la diversidad y de la cantidad de organismos hace que los seres vivos lleven las riendas del funcionamiento del ecosistema.
 
@@ -180,7 +194,7 @@ Cuando aplicamos este concepto a un ecosistema lo hacemos en un sentido amplio. 
 
 La capacidad homeostática de un ecosistema, entendida como capacidad de amortiguación, aumenta a lo largo de la sucesión. En el clímax, por ejemplo en un bosque, las condiciones microclimáticas propias son mucho más acusadas que en las fases iniciales.
 
-### 4.9 Inhibición y paraclímax
+### 5.9 Inhibición y paraclímax
 
 Hay un tercer proceso que puede operar en cualquier momento de la sucesión. La **inhibición** ocurre cuando las especies existentes impiden que lleguen otras. Facilitación, tolerancia e inhibición no son etapas consecutivas, y pueden actuar a la vez.
 
@@ -192,11 +206,11 @@ La inhibición también aparece en estadios iniciales e intermedios. De hecho, e
 
 Estos procesos pueden desviar la sucesión, de manera que el sistema se estabiliza antes de alcanzar el clímax. Esta situación se denomina **paraclímax**. Conviene precisar este término, porque suele aplicarse a comunidades estables que se mantienen por una perturbación continuada, como el pastoreo o los incendios recurrentes. Aquí lo usamos en un sentido más amplio, el de una sucesión detenida, y lo que la detiene es la inhibición. En este caso las perturbaciones no mantienen el bloqueo, sino que ayudan a romperlo. Basta con que sean pequeñas para permitir la llegada de organismos propios del siguiente nivel sucesional. De este modo, el territorio puede acabar alcanzando el clímax.
 
-## 5 La sucesión y la respuesta a las perturbaciones
+## 6 La sucesión y la respuesta a las perturbaciones
 
 Las perturbaciones, como se ha visto, alteran la estructura del sistema y reinician la sucesión de manera total o parcial. La respuesta de un ecosistema a una perturbación depende del momento de la sucesión en el que se encuentre. Dos conceptos permiten describirla: la resistencia y la resiliencia.
 
-### 5.1 Resistencia
+### 6.1 Resistencia
 
 La **resistencia** es la capacidad que tiene un sistema de no verse modificado por una perturbación. Los ecosistemas tienden a ser más resistentes conforme avanza la sucesión.
 
@@ -208,7 +222,7 @@ Imaginemos una misma perturbación, con la misma intensidad, aplicada en dos mom
 >
 > **Respuesta.** Depende de la causa de la perturbación. Si se debe a la llegada de una especie invasora, el ecosistema no sería el mismo. Si se debe a un incendio, es posible que se vuelva a un punto similar. Y si el incendio es tan devastador que destruye el suelo por completo, el sistema retrocedería mucho más.
 
-### 5.2 Resiliencia
+### 6.2 Resiliencia
 
 La **resiliencia** es la capacidad que tiene un sistema de recuperarse después de una perturbación. También aumenta conforme el ecosistema se acerca al clímax, siempre que queden legados que permitan la recuperación: el suelo, las semillas que contiene o las plantas capaces de rebrotar. Un sistema maduro ha acumulado más legados que uno en una fase inicial. Por eso, aunque una perturbación muy intensa lo destruya, puede reconstruirse con más rapidez. Si la perturbación elimina también esos legados, la ventaja desaparece. En ese caso un bosque puede tardar siglos en recuperarse, mientras que una comunidad de hierbas de crecimiento rápido vuelve mucho antes a su estado previo.
 
@@ -218,7 +232,7 @@ A veces la recuperación ni siquiera se completa. Si la perturbación degrada el
 >
 > **Respuesta.** Sí. Cuando se provocan de forma deliberada para recuperar un ecosistema, como en las quemas prescritas, se denominan medidas de restauración. Los dos conceptos no son equivalentes. Una perturbación natural también puede tener efectos favorables, y muchas medidas de restauración, como plantar o retener el suelo, no son perturbaciones.
 
-### 5.3 Hipótesis de la perturbación intermedia
+### 6.3 Hipótesis de la perturbación intermedia
 
 Las perturbaciones no solo hacen retroceder la sucesión, sino que también influyen en la diversidad. La **hipótesis de la perturbación intermedia** propone que la diversidad es máxima cuando las perturbaciones tienen una frecuencia y una intensidad intermedias.
 
